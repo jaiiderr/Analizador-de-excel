@@ -1,0 +1,23 @@
+# Backend Python (FastAPI)
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Frontend Next.js + React + TypeScript
+.next/
+node_modules/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.vscode/
+*.tsbuildinfo
+.DS_Store
+out/
+build/
